@@ -1,7 +1,7 @@
 # Autocad Lt Workflow Hub
 
 <div align="center">
-  <img src="https://img.gta5-mods.com/.png" alt="Autocad Lt Logo"/>
+  <img src="https://logo-marque.com/wp-content/uploads/2020/12/Autocad-Embleme.png" alt="Autocad Lt Logo"/>
 </div>
 
 **Optimize your 2D drafting and documentation pipeline with expert resources for Autocad Lt precision design.**
